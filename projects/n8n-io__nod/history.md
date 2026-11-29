@@ -2,3 +2,4 @@
 - 2026-11-27 | release_update | ⭐3955(+1008) | release=nod-v0.9.8
 - 2026-11-28 | release_update | ⭐4263(+1165) | release=nod-v0.10.3
 - 2026-11-29 | lightweight | ⭐4779(+1424) | release=nod-v0.10.3
+- 2026-11-30 | lightweight | ⭐5204(+1695) | release=nod-v0.10.3
