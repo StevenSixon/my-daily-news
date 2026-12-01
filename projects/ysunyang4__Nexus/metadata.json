@@ -1,17 +1,17 @@
 {
   "full_name": "ysunyang4/Nexus",
   "url": "https://github.com/ysunyang4/Nexus",
-  "description": "A local runtime for AI agents — persistent, rollback-safe execution for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints stay on your own machine.",
+  "description": "A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.",
   "language": "TypeScript",
   "topics": [
     "ai-agent",
-    "browser-extension",
-    "chrome-extension",
     "coding-agents",
+    "desktop-app",
     "llm",
     "local-ai",
     "mcp",
     "ollama",
+    "tauri",
     "webagent"
   ],
   "license": "AGPL-3.0",
@@ -23,13 +23,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 522,
+  "stars_total": 526,
   "created_at": "2026-11-13",
   "pushed_at": "2026-12-01",
-  "latest_release": "v1.4.4",
+  "latest_release": "v1.4.8",
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-01",
-  "streak_days": 10,
+  "last_seen": "2026-12-02",
+  "streak_days": 11,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -101,6 +101,13 @@
       "stars_total": 522,
       "stars_gained": 0,
       "release": "v1.4.4"
+    },
+    {
+      "date": "2026-12-02",
+      "reason": "release_update",
+      "stars_total": 526,
+      "stars_gained": 0,
+      "release": "v1.4.8"
     }
   ]
 }

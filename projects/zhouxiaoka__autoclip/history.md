@@ -11,3 +11,4 @@
 - 2026-11-29 | release_update | ⭐18053(+517) | release=v1.6.3
 - 2026-11-30 | lightweight | ⭐18581(+559) | release=v1.6.3
 - 2026-12-01 | release_update | ⭐19476(+741) | release=v1.6.4
+- 2026-12-02 | release_update | ⭐20036(+796) | release=v1.6.6

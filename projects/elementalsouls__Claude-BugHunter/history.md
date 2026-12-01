@@ -13,3 +13,4 @@
 - 2026-11-29 | lightweight | ⭐27125(+1372) | release=v2.1
 - 2026-11-30 | lightweight | ⭐28375(+1219) | release=v2.1
 - 2026-12-01 | lightweight | ⭐30250(+1516) | release=v2.1
+- 2026-12-02 | lightweight | ⭐31193(+1590) | release=v2.1

@@ -17,3 +17,4 @@
 - 2026-11-29 | lightweight | ⭐2095(+0) | release=speech-helper-v0.1.0
 - 2026-11-30 | release_update | ⭐2113(+0) | release=desktop-v0.8.22
 - 2026-12-01 | lightweight | ⭐2132(+0) | release=desktop-v0.8.22
+- 2026-12-02 | lightweight | ⭐2141(+0) | release=desktop-v0.8.22
