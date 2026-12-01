@@ -3,3 +3,4 @@
 - 2026-11-28 | release_update | ⭐2163(+0) | release=v0.3.4
 - 2026-11-29 | lightweight | ⭐2304(+0) | release=v0.3.4
 - 2026-11-30 | lightweight | ⭐2534(+0) | release=v0.3.4
+- 2026-12-01 | release_update | ⭐2904(+0) | release=v0.3.5

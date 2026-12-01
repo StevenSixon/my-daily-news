@@ -9,3 +9,4 @@
 - 2026-11-28 | lightweight | ⭐12933(+152) | release=2026.4.1
 - 2026-11-29 | lightweight | ⭐13015(+111) | release=2026.4.1
 - 2026-11-30 | lightweight | ⭐13141(+100) | release=2026.4.1
+- 2026-12-01 | release_update | ⭐13316(+143) | release=2026.5.0
