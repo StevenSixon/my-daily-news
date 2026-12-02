@@ -18,3 +18,4 @@
 - 2026-11-30 | release_update | ⭐2113(+0) | release=desktop-v0.8.22
 - 2026-12-01 | lightweight | ⭐2132(+0) | release=desktop-v0.8.22
 - 2026-12-02 | lightweight | ⭐2141(+0) | release=desktop-v0.8.22
+- 2026-12-03 | release_update | ⭐2169(+0) | release=desktop-v0.9.1

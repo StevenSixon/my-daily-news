@@ -12,3 +12,4 @@
 - 2026-11-30 | release_update | ⭐12599(+3065) | release=v4.35.0
 - 2026-12-01 | release_update | ⭐13048(+2904) | release=v4.38.0
 - 2026-12-02 | release_update | ⭐13291(+2904) | release=v4.38.2
+- 2026-12-03 | release_update | ⭐13641(+2804) | release=v4.39.0
