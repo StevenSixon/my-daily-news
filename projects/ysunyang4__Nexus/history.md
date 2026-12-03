@@ -10,3 +10,4 @@
 - 2026-12-01 | release_update | ⭐522(+0) | release=v1.4.4
 - 2026-12-02 | release_update | ⭐526(+0) | release=v1.4.8
 - 2026-12-03 | release_update | ⭐527(+0) | release=v1.5.2
+- 2026-12-04 | lightweight | ⭐528(+0) | release=v1.5.2
