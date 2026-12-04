@@ -1,17 +1,21 @@
 {
   "full_name": "alesha-pro/llm.asm",
   "url": "https://github.com/alesha-pro/llm.asm",
-  "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+  "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
   "language": "Assembly",
   "topics": [
     "assembly",
     "avx2",
     "bare-metal",
+    "gpu",
     "llm",
     "machine-learning",
     "nasm",
+    "nvidia",
     "osdev",
     "qwen",
+    "rtx3090",
+    "sass",
     "transformer",
     "x86-64"
   ],
@@ -24,13 +28,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 5518,
+  "stars_total": 5810,
   "created_at": "2026-11-25",
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-04",
   "latest_release": null,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-04",
-  "streak_days": 8,
+  "last_seen": "2026-12-05",
+  "streak_days": 9,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -86,6 +90,13 @@
       "date": "2026-12-04",
       "reason": "lightweight",
       "stars_total": 5518,
+      "stars_gained": 0,
+      "release": null
+    },
+    {
+      "date": "2026-12-05",
+      "reason": "lightweight",
+      "stars_total": 5810,
       "stars_gained": 0,
       "release": null
     }

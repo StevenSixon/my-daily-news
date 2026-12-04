@@ -1,10 +1,9 @@
 {
   "full_name": "stablyai/orca",
   "url": "https://github.com/stablyai/orca",
-  "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.",
+  "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
   "language": "TypeScript",
   "topics": [
-    "ade",
     "agent-ide",
     "ai-agents",
     "automation",
@@ -21,6 +20,7 @@
     "orchestration",
     "pi",
     "runtime",
+    "swarm",
     "terminal",
     "worktrees",
     "yc-backed"
@@ -43,13 +43,13 @@
     "未提及是否支持自托管 relay/后端服务"
   ],
   "quality_flags": [],
-  "stars_total": 107865,
+  "stars_total": 156315,
   "created_at": "2026-03-17",
-  "pushed_at": "2026-10-27",
-  "latest_release": "v1.4.242",
+  "pushed_at": "2026-12-04",
+  "latest_release": "v1.4.290",
   "first_seen": "2026-06-24",
-  "last_seen": "2026-10-28",
-  "streak_days": 56,
+  "last_seen": "2026-12-05",
+  "streak_days": 57,
   "analysis_updated_at": "2026-07-28T09:05:18+0800",
   "appearances": [
     {
@@ -443,6 +443,13 @@
       "stars_total": 107865,
       "stars_gained": 9241,
       "release": "v1.4.242"
+    },
+    {
+      "date": "2026-12-05",
+      "reason": "release_update",
+      "stars_total": 156315,
+      "stars_gained": 14192,
+      "release": "v1.4.290"
     }
   ]
 }

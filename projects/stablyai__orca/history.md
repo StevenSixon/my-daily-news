@@ -54,3 +54,4 @@
 - 2026-10-26 | release_update | ⭐105503(+9828) | release=v1.4.240
 - 2026-10-27 | release_update | ⭐106845(+9622) | release=v1.4.241
 - 2026-10-28 | release_update | ⭐107865(+9241) | release=v1.4.242
+- 2026-12-05 | release_update | ⭐156315(+14192) | release=v1.4.290
