@@ -1,2 +1,3 @@
 - 2026-12-04 | 🆕新发现 | ⭐211(+0) | release=v0.2.6
 - 2026-12-05 | release_update | ⭐225(+0) | release=v0.2.7
+- 2026-12-06 | star_jump | ⭐303(+0) | release=v0.2.7
