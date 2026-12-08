@@ -1,31 +1,31 @@
 {
   "full_name": "tt-a1i/archify",
   "url": "https://github.com/tt-a1i/archify",
-  "description": "Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.",
+  "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
   "language": "JavaScript",
   "topics": [
     "agent-skills",
-    "architecture-as-code",
+    "ai-agents",
     "architecture-diagram",
-    "claude-skill",
-    "code-visualization",
+    "claude-code",
+    "claude-skills",
+    "code-analysis",
     "codex",
     "coding-agents",
-    "data-flow-diagram",
     "deepseek-harness",
     "developer-tools",
-    "diagram-as-code",
     "diagrams",
     "diagrams-as-code",
     "dsh-plugin",
-    "mermaid-alternative",
+    "flowchart",
+    "llm",
+    "mermaid",
     "opencode",
-    "sequence-diagram",
     "software-architecture",
     "system-design",
-    "text-to-diagram"
+    "visualization"
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "category": "AI 应用",
   "classify_reason": "关键词命中",
   "one_liner": "Any agent Skill: generate beautiful architecture diagrams with dark/light theme toggle and PNG/JPEG/WebP/SVG export",
@@ -34,13 +34,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 63250,
+  "stars_total": 105504,
   "created_at": "2026-04-15",
-  "pushed_at": "2026-09-15",
-  "latest_release": "v2.16.0",
+  "pushed_at": "2026-12-08",
+  "latest_release": "v3.3.5",
   "first_seen": "2026-07-11",
-  "last_seen": "2026-09-16",
-  "streak_days": 29,
+  "last_seen": "2026-12-08",
+  "streak_days": 30,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -245,6 +245,13 @@
       "stars_total": 63250,
       "stars_gained": 9868,
       "release": "v2.16.0"
+    },
+    {
+      "date": "2026-12-08",
+      "reason": "release_update",
+      "stars_total": 105504,
+      "stars_gained": 712,
+      "release": "v3.3.5"
     }
   ]
 }

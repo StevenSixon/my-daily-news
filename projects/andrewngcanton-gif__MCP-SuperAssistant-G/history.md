@@ -2,3 +2,4 @@
 - 2026-12-05 | release_update | ⭐225(+0) | release=v0.2.7
 - 2026-12-06 | star_jump | ⭐303(+0) | release=v0.2.7
 - 2026-12-07 | star_jump | ⭐487(+0) | release=v0.2.7
+- 2026-12-08 | release_update | ⭐612(+0) | release=v0.2.8

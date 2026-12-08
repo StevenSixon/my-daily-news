@@ -1,3 +1,4 @@
 - 2026-12-05 | 🆕新发现 | ⭐17061(+222) | release=@openuidev/devtools@0.3.2
 - 2026-12-06 | lightweight | ⭐18056(+1386) | release=@openuidev/devtools@0.3.2
 - 2026-12-07 | lightweight | ⭐19115(+2111) | release=@openuidev/devtools@0.3.2
+- 2026-12-08 | release_update | ⭐20652(+4419) | release=@openuidev/vue-lang@1.3.0

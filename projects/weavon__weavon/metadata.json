@@ -1,7 +1,7 @@
 {
   "full_name": "weavon/weavon",
   "url": "https://github.com/weavon/weavon",
-  "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+  "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
   "language": "Rust",
   "topics": [
     "better-pandoc",
@@ -34,13 +34,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 774,
+  "stars_total": 886,
   "created_at": "2026-11-09",
-  "pushed_at": "2026-12-06",
-  "latest_release": "v0.2.0",
+  "pushed_at": "2026-12-07",
+  "latest_release": "v0.3.0",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
-  "streak_days": 1,
+  "last_seen": "2026-12-08",
+  "streak_days": 2,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -49,6 +49,13 @@
       "stars_total": 774,
       "stars_gained": 0,
       "release": "v0.2.0"
+    },
+    {
+      "date": "2026-12-08",
+      "reason": "release_update",
+      "stars_total": 886,
+      "stars_gained": 0,
+      "release": "v0.3.0"
     }
   ]
 }
