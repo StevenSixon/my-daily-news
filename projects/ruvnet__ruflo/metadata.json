@@ -4,26 +4,26 @@
   "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
   "language": "TypeScript",
   "topics": [
+    "agent-memory",
+    "agent-orchestration",
     "agentic-ai",
-    "agentic-framework",
     "agentic-workflow",
-    "agents",
     "ai-agents",
-    "ai-assistant",
-    "ai-skills",
     "autonomous-agents",
     "claude",
+    "claude-code",
     "codex",
-    "dsh-plugin",
-    "harness",
+    "hnsw",
+    "mcp",
     "mcp-server",
     "multi-agent",
     "multi-agent-systems",
-    "npm",
-    "skills",
+    "plugins",
+    "rvf",
     "swarm",
     "swarm-intelligence",
-    "typescript"
+    "typescript",
+    "vector-search"
   ],
   "license": "MIT",
   "category": "AI 应用",
@@ -34,13 +34,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 80265,
+  "stars_total": 83380,
   "created_at": "2025-06-02",
-  "pushed_at": "2026-10-30",
-  "latest_release": "v3.65.0",
+  "pushed_at": "2026-12-08",
+  "latest_release": "v3.85.1",
   "first_seen": "2026-08-22",
-  "last_seen": "2026-10-31",
-  "streak_days": 25,
+  "last_seen": "2026-12-09",
+  "streak_days": 26,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -217,6 +217,13 @@
       "stars_total": 80265,
       "stars_gained": 1854,
       "release": "v3.65.0"
+    },
+    {
+      "date": "2026-12-09",
+      "reason": "release_update",
+      "stars_total": 83380,
+      "stars_gained": 222,
+      "release": "v3.85.1"
     }
   ]
 }

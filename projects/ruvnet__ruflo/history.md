@@ -23,3 +23,4 @@
 - 2026-10-29 | release_update | ⭐79935(+2296) | release=v3.63.7
 - 2026-10-30 | release_update | ⭐80103(+1930) | release=v3.63.9
 - 2026-10-31 | release_update | ⭐80265(+1854) | release=v3.65.0
+- 2026-12-09 | release_update | ⭐83380(+222) | release=v3.85.1

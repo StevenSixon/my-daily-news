@@ -24,3 +24,4 @@
 - 2026-12-06 | release_update | ⭐2210(+0) | release=desktop-v0.9.7
 - 2026-12-07 | release_update | ⭐2227(+0) | release=desktop-v0.9.8
 - 2026-12-08 | release_update | ⭐2240(+0) | release=v0.1.29
+- 2026-12-09 | release_update | ⭐2262(+0) | release=desktop-v0.9.10
