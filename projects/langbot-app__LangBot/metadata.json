@@ -1,7 +1,7 @@
 {
   "full_name": "langbot-app/LangBot",
   "url": "https://github.com/langbot-app/LangBot",
-  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
   "language": "Python",
   "topics": [
     "agent",
@@ -34,13 +34,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 20464,
+  "stars_total": 21559,
   "created_at": "2022-12-07",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "latest_release": "v4.12.1",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10",
-  "streak_days": 1,
+  "last_seen": "2026-12-11",
+  "streak_days": 2,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -48,6 +48,13 @@
       "reason": "new",
       "stars_total": 20464,
       "stars_gained": 387,
+      "release": "v4.12.1"
+    },
+    {
+      "date": "2026-12-11",
+      "reason": "lightweight",
+      "stars_total": 21559,
+      "stars_gained": 1119,
       "release": "v4.12.1"
     }
   ]
