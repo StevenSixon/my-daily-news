@@ -6,3 +6,4 @@
 - 2026-12-07 | lightweight | ⭐663(+0) | release=research-artifacts-v1
 - 2026-12-08 | lightweight | ⭐722(+0) | release=research-artifacts-v1
 - 2026-12-11 | lightweight | ⭐835(+0) | release=research-artifacts-v1
+- 2026-12-12 | lightweight | ⭐843(+0) | release=research-artifacts-v1

@@ -13,3 +13,4 @@
 - 2026-12-09 | lightweight | ⭐25158(+867) | release=v0.8.6rc1
 - 2026-12-10 | lightweight | ⭐25254(+1007) | release=v0.8.6rc1
 - 2026-12-11 | lightweight | ⭐25361(+1097) | release=v0.8.6rc1
+- 2026-12-12 | lightweight | ⭐25470(+1179) | release=v0.8.6rc1

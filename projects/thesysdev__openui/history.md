@@ -5,3 +5,4 @@
 - 2026-12-09 | release_update | ⭐21499(+1182) | release=@openuidev/cli@0.6.4
 - 2026-12-10 | release_update | ⭐21993(+5688) | release=@openuidev/server@0.8.0
 - 2026-12-11 | release_update | ⭐22396(+6157) | release=@openuidev/server@0.9.0
+- 2026-12-12 | release_update | ⭐22743(+5893) | release=@openuidev/dashboard-library@1.2.0
