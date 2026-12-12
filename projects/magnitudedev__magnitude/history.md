@@ -8,3 +8,4 @@
 - 2026-12-10 | release_update | ⭐14460(+3172) | release=@magnitudedev/cli@0.3.23
 - 2026-12-11 | release_update | ⭐16171(+4609) | release=@magnitudedev/cli@0.3.25
 - 2026-12-12 | release_update | ⭐17475(+6347) | release=@magnitudedev/cli@0.3.27
+- 2026-12-13 | release_update | ⭐18272(+7587) | release=@magnitudedev/cli@0.3.28

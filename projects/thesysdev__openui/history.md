@@ -6,3 +6,4 @@
 - 2026-12-10 | release_update | ⭐21993(+5688) | release=@openuidev/server@0.8.0
 - 2026-12-11 | release_update | ⭐22396(+6157) | release=@openuidev/server@0.9.0
 - 2026-12-12 | release_update | ⭐22743(+5893) | release=@openuidev/dashboard-library@1.2.0
+- 2026-12-13 | lightweight | ⭐23067(+5928) | release=@openuidev/dashboard-library@1.2.0
