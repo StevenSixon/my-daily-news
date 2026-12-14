@@ -8,3 +8,4 @@
 - 2026-12-12 | release_update | ⭐22743(+5893) | release=@openuidev/dashboard-library@1.2.0
 - 2026-12-13 | lightweight | ⭐23067(+5928) | release=@openuidev/dashboard-library@1.2.0
 - 2026-12-14 | lightweight | ⭐23361(+5302) | release=@openuidev/dashboard-library@1.2.0
+- 2026-12-15 | release_update | ⭐23670(+4643) | release=@openuidev/react-ui@0.20.5

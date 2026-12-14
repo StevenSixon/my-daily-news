@@ -1,24 +1,33 @@
 {
   "full_name": "heygen-com/hyperframes",
   "url": "https://github.com/heygen-com/hyperframes",
-  "description": "Write HTML. Render video. Built for agents.",
+  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
   "language": "TypeScript",
   "topics": [
+    "agent-skills",
     "ai",
+    "ai-agents",
+    "ai-video",
+    "ai-video-editor",
     "animation",
+    "claude-code",
     "ffmpeg",
-    "framework",
     "gsap",
     "html",
+    "html-to-video",
     "mcp",
+    "motion-graphics",
     "puppeteer",
+    "remotion-alternative",
     "rendering",
     "typescript",
-    "video"
+    "video-editing",
+    "video-editor",
+    "video-generation"
   ],
   "license": "Apache-2.0",
   "category": "AI 应用",
-  "classify_reason": "面向代理的HTML到视频渲染工具",
+  "classify_reason": "关键词命中",
   "one_liner": "用HTML编写视频，AI代理原生驱动的渲染引擎。",
   "why_worth_it": "免React依赖，让AI代理直接用HTML生成稳定MP4，CI友好。",
   "tags": [
@@ -35,13 +44,13 @@
     "未展示极端动画场景下的确定性验证结果"
   ],
   "quality_flags": [],
-  "stars_total": 30017,
+  "stars_total": 103852,
   "created_at": "2026-03-10",
-  "pushed_at": "2026-06-23",
-  "latest_release": "v0.7.2",
+  "pushed_at": "2026-12-14",
+  "latest_release": "v0.10.44",
   "first_seen": "2026-06-23",
-  "last_seen": "2026-06-23",
-  "streak_days": 1,
+  "last_seen": "2026-12-15",
+  "streak_days": 2,
   "analysis_updated_at": "2026-06-23T09:18:48+0800",
   "appearances": [
     {
@@ -50,6 +59,13 @@
       "stars_total": 30017,
       "stars_gained": 395,
       "release": "v0.7.2"
+    },
+    {
+      "date": "2026-12-15",
+      "reason": "release_update",
+      "stars_total": 103852,
+      "stars_gained": 1923,
+      "release": "v0.10.44"
     }
   ]
 }
