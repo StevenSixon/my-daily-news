@@ -1,2 +1,3 @@
 - 2026-12-14 | 🆕新发现 | ⭐258(+0) | release=v1.1.9
 - 2026-12-15 | release_update | ⭐262(+0) | release=v1.2.0
+- 2026-12-16 | release_update | ⭐265(+0) | release=v1.2.1
