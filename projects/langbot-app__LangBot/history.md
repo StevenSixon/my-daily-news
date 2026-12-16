@@ -5,3 +5,4 @@
 - 2026-12-14 | lightweight | ⭐24381(+4248) | release=v4.12.2
 - 2026-12-15 | lightweight | ⭐24737(+4981) | release=v4.12.2
 - 2026-12-16 | release_update | ⭐24997(+5089) | release=v4.12.3
+- 2026-12-17 | lightweight | ⭐25277(+5036) | release=v4.12.3

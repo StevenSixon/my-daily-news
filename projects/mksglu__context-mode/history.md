@@ -36,3 +36,4 @@
 - 2026-12-14 | release_update | ⭐38775(+2655) | release=v2.2.18
 - 2026-12-15 | release_update | ⭐40202(+3596) | release=v2.2.20
 - 2026-12-16 | lightweight | ⭐40977(+4998) | release=v2.2.20
+- 2026-12-17 | release_update | ⭐41721(+5826) | release=v2.2.21
