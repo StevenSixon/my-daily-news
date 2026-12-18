@@ -1,7 +1,7 @@
 {
   "full_name": "mirabase/mirabase",
   "url": "https://github.com/mirabase/mirabase",
-  "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+  "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
   "language": "TypeScript",
   "topics": [
     "agent-memory",
@@ -14,11 +14,11 @@
     "knowledge-base",
     "langchain",
     "llm",
-    "llm-memory",
     "long-term-memory",
     "mcp",
     "mcp-server",
     "model-context-protocol",
+    "multi-agent",
     "postgresql",
     "rag",
     "self-hosted",
@@ -34,13 +34,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 471,
+  "stars_total": 619,
   "created_at": "2026-12-07",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-18",
   "latest_release": "v0.11.4",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-18",
-  "streak_days": 4,
+  "last_seen": "2026-12-19",
+  "streak_days": 5,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -68,6 +68,13 @@
       "date": "2026-12-18",
       "reason": "lightweight",
       "stars_total": 471,
+      "stars_gained": 0,
+      "release": "v0.11.4"
+    },
+    {
+      "date": "2026-12-19",
+      "reason": "star_jump",
+      "stars_total": 619,
       "stars_gained": 0,
       "release": "v0.11.4"
     }
