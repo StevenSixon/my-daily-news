@@ -1,7 +1,7 @@
 {
   "full_name": "DicSeek/gemlatch",
   "url": "https://github.com/DicSeek/gemlatch",
-  "description": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
+  "description": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、等待0 Token、最多8路并行的 Gemini 网页端官方 MCP 网关",
   "language": "Rust",
   "topics": [
     "ai",
@@ -30,13 +30,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 468,
+  "stars_total": 476,
   "created_at": "2026-11-30",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-19",
   "latest_release": "v0.8.0",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-19",
-  "streak_days": 7,
+  "last_seen": "2026-12-20",
+  "streak_days": 8,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -85,6 +85,13 @@
       "date": "2026-12-19",
       "reason": "release_update",
       "stars_total": 468,
+      "stars_gained": 0,
+      "release": "v0.8.0"
+    },
+    {
+      "date": "2026-12-20",
+      "reason": "lightweight",
+      "stars_total": 476,
       "stars_gained": 0,
       "release": "v0.8.0"
     }
