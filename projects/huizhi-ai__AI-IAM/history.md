@@ -1,3 +1,4 @@
 - 2026-12-18 | 🆕新发现 | ⭐443(+0) | release=v0.2.0
 - 2026-12-19 | star_jump | ⭐612(+0) | release=v0.2.0
 - 2026-12-20 | star_jump | ⭐818(+0) | release=v0.2.0
+- 2026-12-21 | lightweight | ⭐856(+0) | release=v0.2.0

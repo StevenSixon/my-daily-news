@@ -1,7 +1,7 @@
 {
   "full_name": "1jehuang/jcode",
   "url": "https://github.com/1jehuang/jcode",
-  "description": "The most intelligent agent harness for code",
+  "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
   "language": "Rust",
   "topics": [
     "ai",
@@ -19,7 +19,7 @@
   ],
   "license": "MIT",
   "category": "AI 应用",
-  "classify_reason": "最智能的代码代理工具",
+  "classify_reason": "关键词命中",
   "one_liner": "Rust构建的极致轻量多会话编码代理，内置语义记忆与TUI。",
   "why_worth_it": "为多任务终端开发者提供比Claude Code低20倍内存、245倍启动速度的AI编码搭档，适合长期运行与资源敏感场景。",
   "tags": [
@@ -37,13 +37,13 @@
     "全量命令行参数和高级配置未在片段中体现"
   ],
   "quality_flags": [],
-  "stars_total": 11670,
+  "stars_total": 22939,
   "created_at": "2026-01-05",
-  "pushed_at": "2026-07-27",
-  "latest_release": "v0.60.0",
+  "pushed_at": "2026-12-20",
+  "latest_release": "v1.11.7",
   "first_seen": "2026-06-20",
-  "last_seen": "2026-07-27",
-  "streak_days": 10,
+  "last_seen": "2026-12-21",
+  "streak_days": 11,
   "analysis_updated_at": "2026-07-27T09:21:08+0800",
   "appearances": [
     {
@@ -115,6 +115,13 @@
       "stars_total": 11670,
       "stars_gained": 2909,
       "release": "v0.60.0"
+    },
+    {
+      "date": "2026-12-21",
+      "reason": "release_update",
+      "stars_total": 22939,
+      "stars_gained": 180,
+      "release": "v1.11.7"
     }
   ]
 }

@@ -1,1 +1,2 @@
 - 2026-12-20 | 🆕新发现 | ⭐10939(+598) | release=desktop_v2.0.20
+- 2026-12-21 | lightweight | ⭐11496(+532) | release=desktop_v2.0.20

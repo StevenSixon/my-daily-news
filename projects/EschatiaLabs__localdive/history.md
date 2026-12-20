@@ -2,3 +2,4 @@
 - 2026-12-18 | release_update | ⭐383(+0) | release=v0.2.2
 - 2026-12-19 | release_update | ⭐418(+0) | release=v0.2.3
 - 2026-12-20 | release_update | ⭐439(+0) | release=v0.2.4
+- 2026-12-21 | release_update | ⭐525(+0) | release=v0.2.5
