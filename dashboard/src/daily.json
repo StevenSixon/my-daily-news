@@ -1,6 +1,327 @@
 {
   "editions": [
     {
+      "date": "2026-12-22",
+      "count": 5,
+      "projects": [
+        {
+          "id": "NVIDIA__garak",
+          "fullName": "NVIDIA/garak",
+          "owner": "NVIDIA",
+          "name": "garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "oneLiner": "the LLM vulnerability scanner",
+          "description": "the LLM vulnerability scanner",
+          "language": "Python",
+          "category": "AI 应用",
+          "license": "Apache-2.0",
+          "starsTotal": 11765,
+          "starsGained": 647,
+          "streakDays": 1,
+          "isNew": true,
+          "createdAt": "2023-05-10",
+          "pushedAt": "2026-12-17",
+          "latestRelease": "v0.18.0",
+          "firstSeen": "2026-12-22",
+          "topics": [
+            "ai",
+            "llm-evaluation",
+            "llm-security",
+            "security-scanners",
+            "vulnerability-assessment"
+          ],
+          "appearances": [
+            {
+              "date": "2026-12-22",
+              "reason": "new",
+              "starsTotal": 11765,
+              "starsGained": 647,
+              "release": "v0.18.0"
+            }
+          ],
+          "analysis": []
+        },
+        {
+          "id": "Sudhendra__pretrain-index",
+          "fullName": "Sudhendra/pretrain-index",
+          "owner": "Sudhendra",
+          "name": "pretrain-index",
+          "url": "https://github.com/Sudhendra/pretrain-index",
+          "oneLiner": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+          "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+          "language": "TypeScript",
+          "category": "AI 应用",
+          "license": "NOASSERTION",
+          "starsTotal": 1616,
+          "starsGained": 0,
+          "streakDays": 1,
+          "isNew": true,
+          "createdAt": "2026-12-19",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v0.5.1",
+          "firstSeen": "2026-12-22",
+          "topics": [
+            "ai-agents",
+            "cloudflare-pages",
+            "foundation-models",
+            "knowledge-base",
+            "llm",
+            "machine-learning",
+            "mcp",
+            "mcp-server",
+            "multimodal",
+            "pretraining"
+          ],
+          "appearances": [
+            {
+              "date": "2026-12-22",
+              "reason": "new",
+              "starsTotal": 1616,
+              "starsGained": 0,
+              "release": "v0.5.1"
+            }
+          ],
+          "analysis": []
+        },
+        {
+          "id": "deepseek-ai__3FS",
+          "fullName": "deepseek-ai/3FS",
+          "owner": "deepseek-ai",
+          "name": "3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "oneLiner": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+          "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+          "language": "C++",
+          "category": "AI 应用",
+          "license": "MIT",
+          "starsTotal": 11537,
+          "starsGained": 482,
+          "streakDays": 1,
+          "isNew": true,
+          "createdAt": "2025-02-27",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "",
+          "firstSeen": "2026-12-22",
+          "topics": [
+            "ai-infra",
+            "distributed-file-system",
+            "erasure-coding",
+            "kvcache",
+            "rdma"
+          ],
+          "appearances": [
+            {
+              "date": "2026-12-22",
+              "reason": "new",
+              "starsTotal": 11537,
+              "starsGained": 482,
+              "release": ""
+            }
+          ],
+          "analysis": []
+        },
+        {
+          "id": "yaojingang__AIChat",
+          "fullName": "yaojingang/AIChat",
+          "owner": "yaojingang",
+          "name": "AIChat",
+          "url": "https://github.com/yaojingang/AIChat",
+          "oneLiner": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
+          "description": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
+          "language": "TypeScript",
+          "category": "AI 应用",
+          "license": "MIT",
+          "starsTotal": 201,
+          "starsGained": 0,
+          "streakDays": 1,
+          "isNew": true,
+          "createdAt": "2026-12-21",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "",
+          "firstSeen": "2026-12-22",
+          "topics": [
+            "ai-agent",
+            "aichat",
+            "customer-service",
+            "faq-portal",
+            "fastapi",
+            "live-chat",
+            "nestjs",
+            "pgvector",
+            "rag",
+            "react"
+          ],
+          "appearances": [
+            {
+              "date": "2026-12-22",
+              "reason": "new",
+              "starsTotal": 201,
+              "starsGained": 0,
+              "release": ""
+            }
+          ],
+          "analysis": []
+        },
+        {
+          "id": "vunokfertoas__ai-stocks",
+          "fullName": "vunokfertoas/ai-stocks",
+          "owner": "vunokfertoas",
+          "name": "ai-stocks",
+          "url": "https://github.com/vunokfertoas/ai-stocks",
+          "oneLiner": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuation with explainable factor scores from a bundled snapshot CSV.",
+          "description": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuation with explainable factor scores from a bundled snapshot CSV.",
+          "language": "Python",
+          "category": "AI 应用",
+          "license": "NOASSERTION",
+          "starsTotal": 392,
+          "starsGained": 0,
+          "streakDays": 1,
+          "isNew": true,
+          "createdAt": "2026-12-18",
+          "pushedAt": "2026-12-18",
+          "latestRelease": "v0.1.0",
+          "firstSeen": "2026-12-22",
+          "topics": [
+            "ai",
+            "ai-stocks",
+            "cli",
+            "dow-jones",
+            "fintech",
+            "hang-seng-index",
+            "investing",
+            "nasdaq",
+            "python",
+            "s-p-500",
+            "stock-analysis",
+            "stock-market",
+            "stocks",
+            "trading",
+            "us-stocks"
+          ],
+          "appearances": [
+            {
+              "date": "2026-12-22",
+              "reason": "new",
+              "starsTotal": 392,
+              "starsGained": 0,
+              "release": "v0.1.0"
+            }
+          ],
+          "analysis": []
+        }
+      ],
+      "news": [
+        {
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+          "source": "Anthropic",
+          "sourceType": "official",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        },
+        {
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzbzFlTmNFeGdYTUNQbnBIc3FHNjhTLUhMSE5maHNTZ2VZemNkLTRFbGstX0Y1RkRjTFZMaXBfd196MkM4WEdVUWFKQTVjSGh6TzNTNGFvSEJTdjgxX0p1Zk1IQzVzQndUSGs0?oc=5",
+          "source": "Claude",
+          "sourceType": "official",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        },
+        {
+          "title": "Introducing Claude 3D Builds, now in beta",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11RG5UazZ0M3MxV0hJV1ZZU19DYWZsd2VBYl94LXJDVWowVDQ2ZVk0dHBXVWlFUjMzUUhUU05ERTdNYlpfMUVOZEdlVmp0MXBTNUFJZFFxUDRULTNGY2VhM193U1o?oc=5",
+          "source": "Claude",
+          "sourceType": "official",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        },
+        {
+          "title": "Updating Claude’s constitution",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+          "source": "Anthropic",
+          "sourceType": "official",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        },
+        {
+          "title": "Google’s 70 most helpful tips and prompts of 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "source": "Google AI",
+          "sourceType": "official",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        },
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "source": "OpenAI",
+          "sourceType": "official",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI",
+          "sourceType": "official",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        },
+        {
+          "title": "Claude sabotaged latest Strata release?",
+          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+          "source": "Hacker News",
+          "sourceType": "community",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        },
+        {
+          "title": "I hope Anthropic don’t bring an end to our luck",
+          "url": "https://simmsreeve.com/blog/lucky/",
+          "source": "Hacker News",
+          "sourceType": "community",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        },
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "HF Blog",
+          "sourceType": "hf",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "source": "HF Blog",
+          "sourceType": "hf",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        },
+        {
+          "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+          "url": "https://arxiv.org/abs/2612.29581",
+          "source": "arXiv cs.AI",
+          "sourceType": "paper",
+          "published": "2026-12-21",
+          "summary": "",
+          "category": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "count": 5,
       "projects": [
@@ -20,7 +341,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2025-08-24",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v5.5.1",
           "firstSeen": "2026-12-21",
           "topics": [
@@ -49,6 +370,13 @@
               "starsTotal": 679,
               "starsGained": 326,
               "release": "v5.5.1"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "star_jump",
+              "starsTotal": 1148,
+              "starsGained": 471,
+              "release": "v5.5.1"
             }
           ],
           "analysis": []
@@ -70,7 +398,7 @@
           "isNew": true,
           "createdAt": "2026-12-17",
           "pushedAt": "2026-12-20",
-          "latestRelease": "v0.9.2",
+          "latestRelease": "v0.9.3",
           "firstSeen": "2026-12-21",
           "topics": [
             "accessibility",
@@ -97,6 +425,13 @@
               "starsTotal": 345,
               "starsGained": 0,
               "release": "v0.9.2"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 399,
+              "starsGained": 0,
+              "release": "v0.9.3"
             }
           ],
           "analysis": []
@@ -117,7 +452,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-15",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v0.6.3",
           "firstSeen": "2026-12-21",
           "topics": [
@@ -147,6 +482,13 @@
               "starsTotal": 465,
               "starsGained": 0,
               "release": "v0.6.3"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 553,
+              "starsGained": 0,
+              "release": "v0.6.3"
             }
           ],
           "analysis": []
@@ -167,8 +509,8 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-10",
-          "pushedAt": "2026-12-20",
-          "latestRelease": "v0.3.35",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v0.3.37",
           "firstSeen": "2026-12-21",
           "topics": [
             "ai-red-teaming",
@@ -197,6 +539,13 @@
               "starsTotal": 669,
               "starsGained": 0,
               "release": "v0.3.35"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 768,
+              "starsGained": 0,
+              "release": "v0.3.37"
             }
           ],
           "analysis": []
@@ -234,6 +583,13 @@
               "date": "2026-12-21",
               "reason": "new",
               "starsTotal": 211,
+              "starsGained": 0,
+              "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "star_jump",
+              "starsTotal": 384,
               "starsGained": 0,
               "release": ""
             }
@@ -318,7 +674,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2024-12-09",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "desktop_v2.0.20",
           "firstSeen": "2026-12-20",
           "topics": [
@@ -349,6 +705,13 @@
               "reason": "lightweight",
               "starsTotal": 11496,
               "starsGained": 532,
+              "release": "desktop_v2.0.20"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 12434,
+              "starsGained": 1326,
               "release": "desktop_v2.0.20"
             }
           ],
@@ -467,7 +830,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-16",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "",
           "firstSeen": "2026-12-20",
           "topics": [
@@ -504,6 +867,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 845,
+              "starsGained": 0,
+              "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 877,
               "starsGained": 0,
               "release": ""
             }
@@ -548,6 +918,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 559,
+              "starsGained": 0,
+              "release": "v0.1.0-beta.2"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 619,
               "starsGained": 0,
               "release": "v0.1.0-beta.2"
             }
@@ -709,6 +1086,13 @@
               "starsTotal": 6410,
               "starsGained": 3162,
               "release": "v3.0.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "star_jump",
+              "starsTotal": 8630,
+              "starsGained": 4287,
+              "release": "v3.0.0"
             }
           ],
           "analysis": []
@@ -762,6 +1146,13 @@
               "starsTotal": 1445,
               "starsGained": 0,
               "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 1448,
+              "starsGained": 0,
+              "release": ""
             }
           ],
           "analysis": []
@@ -776,14 +1167,14 @@
           "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
           "language": "Go",
           "category": "AI 应用",
-          "license": "Apache-2.0",
+          "license": "NOASSERTION",
           "starsTotal": 634,
           "starsGained": 0,
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-17",
-          "pushedAt": "2026-12-20",
-          "latestRelease": "v0.7.4",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v0.7.11",
           "firstSeen": "2026-12-19",
           "topics": [
             "ai-agent",
@@ -828,6 +1219,13 @@
               "starsTotal": 1161,
               "starsGained": 0,
               "release": "v0.7.4"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 1289,
+              "starsGained": 0,
+              "release": "v0.7.11"
             }
           ],
           "analysis": []
@@ -894,6 +1292,13 @@
               "starsTotal": 503,
               "starsGained": 0,
               "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "star_jump",
+              "starsTotal": 1439,
+              "starsGained": 0,
+              "release": ""
             }
           ],
           "analysis": []
@@ -958,6 +1363,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 489,
+              "starsGained": 0,
+              "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "star_jump",
+              "starsTotal": 1898,
               "starsGained": 0,
               "release": ""
             }
@@ -1172,6 +1584,13 @@
               "starsTotal": 7399,
               "starsGained": 1508,
               "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 7594,
+              "starsGained": 2090,
+              "release": ""
             }
           ],
           "analysis": []
@@ -1192,7 +1611,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-16",
-          "pushedAt": "2026-12-17",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v0.2.0",
           "firstSeen": "2026-12-18",
           "topics": [
@@ -1233,6 +1652,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 856,
+              "starsGained": 0,
+              "release": "v0.2.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 921,
               "starsGained": 0,
               "release": "v0.2.0"
             }
@@ -1473,7 +1899,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2025-10-31",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "",
           "firstSeen": "2026-12-17",
           "topics": [
@@ -1533,6 +1959,13 @@
               "starsTotal": 74329,
               "starsGained": 4166,
               "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 74795,
+              "starsGained": 4495,
+              "release": ""
             }
           ],
           "analysis": []
@@ -1553,8 +1986,8 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-14",
-          "pushedAt": "2026-12-20",
-          "latestRelease": "v0.9.7",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v0.9.9",
           "firstSeen": "2026-12-17",
           "topics": [
             "ai-agent",
@@ -1613,6 +2046,13 @@
               "starsTotal": 6494,
               "starsGained": 0,
               "release": "v0.9.7"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 7021,
+              "starsGained": 0,
+              "release": "v0.9.9"
             }
           ],
           "analysis": []
@@ -1633,7 +2073,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-15",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v0.2.5",
           "firstSeen": "2026-12-17",
           "topics": [
@@ -1693,6 +2133,13 @@
               "starsTotal": 525,
               "starsGained": 0,
               "release": "v0.2.5"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 561,
+              "starsGained": 0,
+              "release": "v0.2.5"
             }
           ],
           "analysis": []
@@ -1713,7 +2160,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-11-28",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "ultron-v1.1.0",
           "firstSeen": "2026-12-17",
           "topics": [
@@ -1768,6 +2215,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 2218,
+              "starsGained": 0,
+              "release": "ultron-v1.1.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 2654,
               "starsGained": 0,
               "release": "ultron-v1.1.0"
             }
@@ -1986,7 +2440,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-15",
-          "pushedAt": "2026-12-18",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v0.3.0",
           "firstSeen": "2026-12-16",
           "topics": [
@@ -2051,6 +2505,13 @@
               "starsTotal": 35610,
               "starsGained": 0,
               "release": "v0.3.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 38351,
+              "starsGained": 0,
+              "release": "v0.3.0"
             }
           ],
           "analysis": []
@@ -2071,7 +2532,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-11-26",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v0.7.0",
           "firstSeen": "2026-12-16",
           "topics": [
@@ -2124,6 +2585,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 1530,
+              "starsGained": 0,
+              "release": "v0.7.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 1569,
               "starsGained": 0,
               "release": "v0.7.0"
             }
@@ -2202,6 +2670,13 @@
               "starsTotal": 408,
               "starsGained": 0,
               "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 479,
+              "starsGained": 0,
+              "release": ""
             }
           ],
           "analysis": []
@@ -2222,8 +2697,8 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-09",
-          "pushedAt": "2026-12-20",
-          "latestRelease": "v0.17.0",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v0.19.0",
           "firstSeen": "2026-12-16",
           "topics": [
             "agent",
@@ -2272,6 +2747,13 @@
               "starsTotal": 356,
               "starsGained": 0,
               "release": "v0.17.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 366,
+              "starsGained": 0,
+              "release": "v0.19.0"
             }
           ],
           "analysis": []
@@ -2505,8 +2987,8 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-10",
-          "pushedAt": "2026-12-20",
-          "latestRelease": "v0.11.0",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v0.12.0",
           "firstSeen": "2026-12-15",
           "topics": [
             "accessibility",
@@ -2573,6 +3055,13 @@
               "starsTotal": 616,
               "starsGained": 0,
               "release": "v0.11.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 746,
+              "starsGained": 0,
+              "release": "v0.12.0"
             }
           ],
           "analysis": []
@@ -2764,7 +3253,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-07",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v0.11.8",
           "firstSeen": "2026-12-15",
           "topics": [
@@ -2836,6 +3325,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 1036,
+              "starsGained": 0,
+              "release": "v0.11.8"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 1083,
               "starsGained": 0,
               "release": "v0.11.8"
             }
@@ -3066,8 +3562,8 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-11-30",
-          "pushedAt": "2026-12-19",
-          "latestRelease": "v1.2.5",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v1.2.7",
           "firstSeen": "2026-12-14",
           "topics": [
             "51job",
@@ -3141,6 +3637,13 @@
               "starsTotal": 283,
               "starsGained": 0,
               "release": "v1.2.5"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 288,
+              "starsGained": 0,
+              "release": "v1.2.7"
             }
           ],
           "analysis": []
@@ -3161,7 +3664,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-11-25",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v0.10.0",
           "firstSeen": "2026-12-14",
           "topics": [
@@ -3229,6 +3732,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 381,
+              "starsGained": 0,
+              "release": "v0.10.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 391,
               "starsGained": 0,
               "release": "v0.10.0"
             }
@@ -3498,6 +4008,13 @@
               "starsTotal": 225,
               "starsGained": 0,
               "release": "v1.1.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 226,
+              "starsGained": 0,
+              "release": "v1.1.0"
             }
           ],
           "analysis": []
@@ -3518,7 +4035,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-06",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v0.1.0",
           "firstSeen": "2026-12-13",
           "topics": [
@@ -3597,6 +4114,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 1455,
+              "starsGained": 0,
+              "release": "v0.1.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 1736,
               "starsGained": 0,
               "release": "v0.1.0"
             }
@@ -3698,6 +4222,13 @@
             },
             {
               "date": "2026-12-21",
+              "reason": "lightweight",
+              "starsTotal": 1111,
+              "starsGained": 0,
+              "release": "v1.0.0"
+            },
+            {
+              "date": "2026-12-22",
               "reason": "lightweight",
               "starsTotal": 1111,
               "starsGained": 0,
@@ -3804,6 +4335,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 490,
+              "starsGained": 0,
+              "release": "v0.8.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 507,
               "starsGained": 0,
               "release": "v0.8.0"
             }
@@ -3933,7 +4471,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-10",
-          "pushedAt": "2026-12-18",
+          "pushedAt": "2026-12-21",
           "latestRelease": "",
           "firstSeen": "2026-12-12",
           "topics": [
@@ -4019,6 +4557,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 8229,
+              "starsGained": 0,
+              "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 8343,
               "starsGained": 0,
               "release": ""
             }
@@ -4241,6 +4786,13 @@
               "starsTotal": 574,
               "starsGained": 0,
               "release": "v3.0.1"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 606,
+              "starsGained": 0,
+              "release": "v3.0.1"
             }
           ],
           "analysis": []
@@ -4423,8 +4975,8 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-09",
-          "pushedAt": "2026-12-20",
-          "latestRelease": "v1.1.0",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v2.0.0",
           "firstSeen": "2026-12-11",
           "topics": [
             "2d-animation",
@@ -4523,6 +5075,13 @@
               "starsTotal": 3768,
               "starsGained": 0,
               "release": "v1.1.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 3841,
+              "starsGained": 0,
+              "release": "v2.0.0"
             }
           ],
           "analysis": []
@@ -4543,7 +5102,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-08",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v1.1.0",
           "firstSeen": "2026-12-11",
           "topics": [
@@ -4639,6 +5198,13 @@
               "starsTotal": 2321,
               "starsGained": 0,
               "release": "v1.1.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 2443,
+              "starsGained": 0,
+              "release": "v1.1.0"
             }
           ],
           "analysis": []
@@ -4715,7 +5281,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-04",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "",
           "firstSeen": "2026-12-11",
           "topics": [
@@ -4802,6 +5368,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 1541,
+              "starsGained": 0,
+              "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 1577,
               "starsGained": 0,
               "release": ""
             }
@@ -5784,6 +6357,13 @@
               "starsTotal": 974,
               "starsGained": 0,
               "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 996,
+              "starsGained": 0,
+              "release": ""
             }
           ],
           "analysis": []
@@ -5920,6 +6500,13 @@
               "starsTotal": 3838,
               "starsGained": 0,
               "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 3950,
+              "starsGained": 0,
+              "release": ""
             }
           ],
           "analysis": []
@@ -6054,6 +6641,13 @@
               "starsTotal": 339,
               "starsGained": 0,
               "release": "v0.1.1"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 382,
+              "starsGained": 0,
+              "release": "v0.1.1"
             }
           ],
           "analysis": []
@@ -6074,8 +6668,8 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-11-30",
-          "pushedAt": "2026-12-10",
-          "latestRelease": "v0.0.7",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v0.0.8",
           "firstSeen": "2026-12-09",
           "topics": [
             "ai-agent",
@@ -6184,6 +6778,13 @@
               "starsTotal": 351,
               "starsGained": 0,
               "release": "v0.0.7"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 597,
+              "starsGained": 0,
+              "release": "v0.0.8"
             }
           ],
           "analysis": []
@@ -6564,6 +7165,13 @@
               "starsTotal": 717,
               "starsGained": 0,
               "release": "v1.0.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 718,
+              "starsGained": 0,
+              "release": "v1.0.0"
             }
           ],
           "analysis": []
@@ -6702,6 +7310,13 @@
               "starsTotal": 1651,
               "starsGained": 0,
               "release": "v0.6.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 1683,
+              "starsGained": 0,
+              "release": "v0.6.0"
             }
           ],
           "analysis": []
@@ -6828,6 +7443,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 393,
+              "starsGained": 0,
+              "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 394,
               "starsGained": 0,
               "release": ""
             }
@@ -7108,8 +7730,8 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-12-06",
-          "pushedAt": "2026-12-20",
-          "latestRelease": "v0.1.3",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v0.1.4",
           "firstSeen": "2026-12-07",
           "topics": [
             "agentic-ai",
@@ -7228,6 +7850,13 @@
               "starsTotal": 8660,
               "starsGained": 0,
               "release": "v0.1.3"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 8842,
+              "starsGained": 0,
+              "release": "v0.1.4"
             }
           ],
           "analysis": []
@@ -7248,13 +7877,14 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2025-06-06",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v2.2.2",
           "firstSeen": "2026-12-07",
           "topics": [
             "agent",
             "ai",
             "ai-penetration-testing",
+            "aof",
             "autonomous-exploit-testing",
             "cybersecurity",
             "generative-ai",
@@ -7369,6 +7999,13 @@
               "reason": "lightweight",
               "starsTotal": 20921,
               "starsGained": 9188,
+              "release": "v2.2.2"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 21746,
+              "starsGained": 9491,
               "release": "v2.2.2"
             }
           ],
@@ -7983,6 +8620,13 @@
               "starsTotal": 277,
               "starsGained": 0,
               "release": "v0.3.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 277,
+              "starsGained": 0,
+              "release": "v0.3.0"
             }
           ],
           "analysis": []
@@ -8225,6 +8869,13 @@
             },
             {
               "date": "2026-12-21",
+              "reason": "lightweight",
+              "starsTotal": 1297,
+              "starsGained": 0,
+              "release": "v0.8.0"
+            },
+            {
+              "date": "2026-12-22",
               "reason": "lightweight",
               "starsTotal": 1297,
               "starsGained": 0,
@@ -8476,7 +9127,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-11-22",
-          "pushedAt": "2026-11-30",
+          "pushedAt": "2026-12-21",
           "latestRelease": "",
           "firstSeen": "2026-12-05",
           "topics": [
@@ -8559,6 +9210,13 @@
               "date": "2026-12-14",
               "reason": "lightweight",
               "starsTotal": 657,
+              "starsGained": 0,
+              "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 778,
               "starsGained": 0,
               "release": ""
             }
@@ -8963,6 +9621,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 558,
+              "starsGained": 0,
+              "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 575,
               "starsGained": 0,
               "release": ""
             }
@@ -9413,6 +10078,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 997,
+              "starsGained": 0,
+              "release": "v0.3.4"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 1017,
               "starsGained": 0,
               "release": "v0.3.4"
             }
@@ -10151,7 +10823,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-11-24",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "research-artifacts-v1",
           "firstSeen": "2026-12-02",
           "topics": [
@@ -10294,6 +10966,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 930,
+              "starsGained": 0,
+              "release": "research-artifacts-v1"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 1088,
               "starsGained": 0,
               "release": "research-artifacts-v1"
             }
@@ -10565,6 +11244,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 520,
+              "starsGained": 0,
+              "release": "latest"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 526,
               "starsGained": 0,
               "release": "latest"
             }
@@ -12572,7 +13258,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-11-25",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "",
           "firstSeen": "2026-11-27",
           "topics": [
@@ -12764,6 +13450,13 @@
               "date": "2026-12-21",
               "reason": "lightweight",
               "starsTotal": 9184,
+              "starsGained": 0,
+              "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 9329,
               "starsGained": 0,
               "release": ""
             }
@@ -27690,8 +28383,8 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-08-12",
-          "pushedAt": "2026-11-05",
-          "latestRelease": "skills-v0.60.1",
+          "pushedAt": "2026-12-20",
+          "latestRelease": "skills-v0.64.0",
           "firstSeen": "2026-11-05",
           "topics": [
             "3d-models",
@@ -27729,6 +28422,13 @@
               "starsTotal": 2947,
               "starsGained": 674,
               "release": "skills-v0.60.1"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 5596,
+              "starsGained": 102,
+              "release": "skills-v0.64.0"
             }
           ],
           "analysis": []
@@ -65108,7 +65808,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-03-04",
-          "pushedAt": "2026-12-18",
+          "pushedAt": "2026-12-21",
           "latestRelease": "",
           "firstSeen": "2026-09-09",
           "topics": [],
@@ -65237,6 +65937,13 @@
               "reason": "lightweight",
               "starsTotal": 12399,
               "starsGained": 3634,
+              "release": ""
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 12605,
+              "starsGained": 3746,
               "release": ""
             }
           ],
@@ -68234,8 +68941,8 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-06-12",
-          "pushedAt": "2026-12-20",
-          "latestRelease": "@magnitudedev/cli@0.3.44",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "@magnitudedev/cli@0.3.47",
           "firstSeen": "2026-09-04",
           "topics": [],
           "appearances": [
@@ -68371,6 +69078,13 @@
               "starsTotal": 23253,
               "starsGained": 4755,
               "release": "@magnitudedev/cli@0.3.44"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 23814,
+              "starsGained": 4510,
+              "release": "@magnitudedev/cli@0.3.47"
             }
           ],
           "analysis": []
@@ -102911,7 +103625,7 @@
           "streakDays": 10,
           "isNew": false,
           "createdAt": "2026-01-05",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v1.11.7",
           "firstSeen": "2026-06-20",
           "topics": [
@@ -103004,6 +103718,13 @@
               "reason": "release_update",
               "starsTotal": 22939,
               "starsGained": 180,
+              "release": "v1.11.7"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 23393,
+              "starsGained": 454,
               "release": "v1.11.7"
             }
           ],
@@ -106426,7 +107147,7 @@
           "streakDays": 9,
           "isNew": false,
           "createdAt": "2026-01-05",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v1.11.7",
           "firstSeen": "2026-06-20",
           "topics": [
@@ -106519,6 +107240,13 @@
               "reason": "release_update",
               "starsTotal": 22939,
               "starsGained": 180,
+              "release": "v1.11.7"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 23393,
+              "starsGained": 454,
               "release": "v1.11.7"
             }
           ],
@@ -131850,17 +132578,25 @@
           "streakDays": 13,
           "isNew": false,
           "createdAt": "2026-01-10",
-          "pushedAt": "2026-11-18",
-          "latestRelease": "v3.35.0",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v3.37.0",
           "firstSeen": "2026-06-21",
           "topics": [
             "a-stock",
             "ai-agent",
             "aigc",
+            "desktop-app",
+            "electron",
+            "equity-research",
+            "hk-stock",
             "llm",
+            "mcp",
             "quant",
             "quantitative-finance",
-            "quantitative-trading"
+            "quantitative-trading",
+            "stock-analysis",
+            "taiwan-stock",
+            "us-stock"
           ],
           "appearances": [
             {
@@ -132023,6 +132759,13 @@
               "starsTotal": 73320,
               "starsGained": 3653,
               "release": "v3.35.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 78083,
+              "starsGained": 110,
+              "release": "v3.37.0"
             }
           ],
           "analysis": [
@@ -149614,17 +150357,25 @@
           "streakDays": 9,
           "isNew": false,
           "createdAt": "2026-01-10",
-          "pushedAt": "2026-11-18",
-          "latestRelease": "v3.35.0",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v3.37.0",
           "firstSeen": "2026-06-21",
           "topics": [
             "a-stock",
             "ai-agent",
             "aigc",
+            "desktop-app",
+            "electron",
+            "equity-research",
+            "hk-stock",
             "llm",
+            "mcp",
             "quant",
             "quantitative-finance",
-            "quantitative-trading"
+            "quantitative-trading",
+            "stock-analysis",
+            "taiwan-stock",
+            "us-stock"
           ],
           "appearances": [
             {
@@ -149787,6 +150538,13 @@
               "starsTotal": 73320,
               "starsGained": 3653,
               "release": "v3.35.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 78083,
+              "starsGained": 110,
+              "release": "v3.37.0"
             }
           ],
           "analysis": [
@@ -151016,7 +151774,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-04-01",
-          "pushedAt": "2026-12-19",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v0.1.21",
           "firstSeen": "2026-06-28",
           "topics": [
@@ -151149,6 +151907,13 @@
               "reason": "release_update",
               "starsTotal": 40494,
               "starsGained": 241,
+              "release": "v0.1.21"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 41615,
+              "starsGained": 302,
               "release": "v0.1.21"
             }
           ],
@@ -162265,7 +163030,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2025-07-22",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v1.0.8",
           "firstSeen": "2026-06-24",
           "topics": [
@@ -162443,6 +163208,13 @@
               "reason": "release_update",
               "starsTotal": 274790,
               "starsGained": 3944,
+              "release": "v1.0.8"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 275186,
+              "starsGained": 3706,
               "release": "v1.0.8"
             }
           ],
@@ -162622,7 +163394,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-01-18",
-          "pushedAt": "2026-11-17",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v2.2.3",
           "firstSeen": "2026-06-24",
           "topics": [
@@ -162984,6 +163756,13 @@
               "reason": "lightweight",
               "starsTotal": 306378,
               "starsGained": 1109,
+              "release": "v2.2.3"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 326229,
+              "starsGained": 605,
               "release": "v2.2.3"
             }
           ],
@@ -169272,17 +170051,25 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-01-10",
-          "pushedAt": "2026-11-18",
-          "latestRelease": "v3.35.0",
+          "pushedAt": "2026-12-21",
+          "latestRelease": "v3.37.0",
           "firstSeen": "2026-06-21",
           "topics": [
             "a-stock",
             "ai-agent",
             "aigc",
+            "desktop-app",
+            "electron",
+            "equity-research",
+            "hk-stock",
             "llm",
+            "mcp",
             "quant",
             "quantitative-finance",
-            "quantitative-trading"
+            "quantitative-trading",
+            "stock-analysis",
+            "taiwan-stock",
+            "us-stock"
           ],
           "appearances": [
             {
@@ -169445,6 +170232,13 @@
               "starsTotal": 73320,
               "starsGained": 3653,
               "release": "v3.35.0"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "release_update",
+              "starsTotal": 78083,
+              "starsGained": 110,
+              "release": "v3.37.0"
             }
           ],
           "analysis": [
@@ -171264,7 +172058,7 @@
           "streakDays": 1,
           "isNew": true,
           "createdAt": "2026-01-05",
-          "pushedAt": "2026-12-20",
+          "pushedAt": "2026-12-21",
           "latestRelease": "v1.11.7",
           "firstSeen": "2026-06-20",
           "topics": [
@@ -171357,6 +172151,13 @@
               "reason": "release_update",
               "starsTotal": 22939,
               "starsGained": 180,
+              "release": "v1.11.7"
+            },
+            {
+              "date": "2026-12-22",
+              "reason": "lightweight",
+              "starsTotal": 23393,
+              "starsGained": 454,
               "release": "v1.11.7"
             }
           ],
