@@ -1,10 +1,13 @@
 {
   "full_name": "codeWithNitish01/OpenUltron",
   "url": "https://github.com/codeWithNitish01/OpenUltron",
-  "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+  "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
   "language": "Python",
   "topics": [
+    "ai-agent",
     "ai-assistant",
+    "android",
+    "computer-use",
     "jarvis",
     "llm",
     "local-first",
@@ -31,13 +34,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 2654,
+  "stars_total": 3036,
   "created_at": "2026-11-28",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-22",
   "latest_release": "ultron-v1.1.0",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "streak_days": 6,
+  "last_seen": "2026-12-23",
+  "streak_days": 7,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -79,6 +82,13 @@
       "date": "2026-12-22",
       "reason": "lightweight",
       "stars_total": 2654,
+      "stars_gained": 0,
+      "release": "ultron-v1.1.0"
+    },
+    {
+      "date": "2026-12-23",
+      "reason": "lightweight",
+      "stars_total": 3036,
       "stars_gained": 0,
       "release": "ultron-v1.1.0"
     }
