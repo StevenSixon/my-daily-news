@@ -1,3 +1,4 @@
 - 2026-12-22 | 🆕新发现 | ⭐201(+0) | release=-
 - 2026-12-23 | lightweight | ⭐244(+0) | release=-
 - 2026-12-24 | lightweight | ⭐248(+0) | release=-
+- 2026-12-25 | lightweight | ⭐252(+0) | release=-

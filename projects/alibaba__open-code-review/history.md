@@ -48,3 +48,4 @@
 - 2026-12-04 | release_update | ⭐58040(+1678) | release=v1.14.8
 - 2026-12-23 | release_update | ⭐59918(+55) | release=v1.15.0
 - 2026-12-24 | release_update | ⭐60296(+419) | release=v1.15.1
+- 2026-12-25 | lightweight | ⭐60763(+440) | release=v1.15.1
