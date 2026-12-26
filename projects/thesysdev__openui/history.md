@@ -10,3 +10,4 @@
 - 2026-12-14 | lightweight | ⭐23361(+5302) | release=@openuidev/dashboard-library@1.2.0
 - 2026-12-15 | release_update | ⭐23670(+4643) | release=@openuidev/react-ui@0.20.5
 - 2026-12-26 | release_update | ⭐25794(+301) | release=@openuidev/vue-lang@1.3.2
+- 2026-12-27 | lightweight | ⭐26593(+910) | release=@openuidev/vue-lang@1.3.2

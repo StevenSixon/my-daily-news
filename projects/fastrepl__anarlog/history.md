@@ -5,3 +5,4 @@
 - 2026-12-24 | release_update | ⭐13720(+2823) | release=desktop_v2.0.21
 - 2026-12-25 | lightweight | ⭐14052(+3416) | release=desktop_v2.0.21
 - 2026-12-26 | release_update | ⭐14430(+3757) | release=desktop_v2.0.22
+- 2026-12-27 | lightweight | ⭐14632(+4169) | release=desktop_v2.0.22
