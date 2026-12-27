@@ -1,7 +1,7 @@
 {
   "full_name": "starixs/StarDive",
   "url": "https://github.com/starixs/StarDive",
-  "description": "用中文语音控制 Mac 和 Windows。StarDive 基于字节跳动 Seed 和阿里通义千问，优化了中文语音识别、屏幕理解与桌面操作。你可以让它指出按钮、预演步骤，也可以授权它帮你点击和输入。源自 Freefall，对标 OpenAI Skydive。Mandarin voice control for macOS and Windows. 源码公开，新增部分限非商用。",
+  "description": "Native voice & screen AI agent for macOS & Windows: background AX actions, Agent Island, BYOK, Ollama & MCP. 原生语音桌面 AI Agent，人机交互新范式。",
   "language": "Python",
   "topics": [
     "ai-agent",
@@ -11,18 +11,18 @@
     "desktop-agent",
     "doubao",
     "doubao-seed",
-    "freefall",
     "gui-agent",
+    "local-llm",
     "macos",
     "macos-automation",
+    "mcp",
+    "ollama",
     "openai-skydive",
-    "python",
     "qwen",
-    "screen-understanding",
-    "swift",
+    "skydive-alternative",
     "voice-agent",
+    "voice-assistant",
     "voice-control",
-    "volcengine",
     "windows"
   ],
   "license": "NOASSERTION",
@@ -34,13 +34,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 918,
+  "stars_total": 1026,
   "created_at": "2026-12-16",
-  "pushed_at": "2026-12-26",
-  "latest_release": "v0.0.26",
+  "pushed_at": "2026-12-27",
+  "latest_release": "v0.0.27",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27",
-  "streak_days": 2,
+  "last_seen": "2026-12-28",
+  "streak_days": 3,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -56,6 +56,13 @@
       "stars_total": 918,
       "stars_gained": 0,
       "release": "v0.0.26"
+    },
+    {
+      "date": "2026-12-28",
+      "reason": "release_update",
+      "stars_total": 1026,
+      "stars_gained": 0,
+      "release": "v0.0.27"
     }
   ]
 }

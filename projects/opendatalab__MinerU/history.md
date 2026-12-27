@@ -2,3 +2,4 @@
 - 2026-06-27 | lightweight | ⭐70271(+944) | release=mineru-3.4.0-released
 - 2026-06-29 | lightweight | ⭐71371(+426) | release=mineru-3.4.0-released
 - 2026-12-27 | release_update | ⭐86066(+51) | release=mineru-4.5.5-released
+- 2026-12-28 | release_update | ⭐86988(+962) | release=mineru-4.5.6-released
