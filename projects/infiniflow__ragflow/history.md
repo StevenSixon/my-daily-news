@@ -1,3 +1,4 @@
 - 2026-08-14 | 🆕新发现 | ⭐88011(+465) | release=v0.26.4
 - 2026-08-15 | lightweight | ⭐88379(+474) | release=v0.26.4
 - 2026-12-30 | release_update | ⭐96574(+273) | release=v1.1.0
+- 2026-12-31 | lightweight | ⭐97140(+626) | release=v1.1.0
