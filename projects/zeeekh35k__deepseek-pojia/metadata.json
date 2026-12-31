@@ -1,7 +1,7 @@
 {
   "full_name": "zeeekh35k/deepseek-pojia",
   "url": "https://github.com/zeeekh35k/deepseek-pojia",
-  "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+  "description": "deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。",
   "language": "Python",
   "topics": [
     "ai",
@@ -12,7 +12,7 @@
     "plugin",
     "prompt"
   ],
-  "license": "NOASSERTION",
+  "license": "MIT",
   "category": "AI 应用",
   "classify_reason": "关键词命中",
   "one_liner": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
@@ -23,11 +23,11 @@
   "quality_flags": [],
   "stars_total": 969,
   "created_at": "2026-12-23",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-31",
   "latest_release": "v4.2.0",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-31",
-  "streak_days": 7,
+  "last_seen": "2027-01-01",
+  "streak_days": 8,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -74,6 +74,13 @@
     },
     {
       "date": "2026-12-31",
+      "reason": "lightweight",
+      "stars_total": 969,
+      "stars_gained": 0,
+      "release": "v4.2.0"
+    },
+    {
+      "date": "2027-01-01",
       "reason": "lightweight",
       "stars_total": 969,
       "stars_gained": 0,
