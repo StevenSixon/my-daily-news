@@ -18,3 +18,4 @@
 - 2026-12-30 | lightweight | ⭐1968(+0) | release=v0.2.0
 - 2026-12-31 | lightweight | ⭐1979(+0) | release=v0.2.0
 - 2027-01-01 | lightweight | ⭐1989(+0) | release=v0.2.0
+- 2027-01-02 | lightweight | ⭐1999(+0) | release=v0.2.0

@@ -1,3 +1,4 @@
 - 2026-12-30 | 🆕新发现 | ⭐950(+0) | release=v5.0.0
 - 2026-12-31 | star_jump | ⭐1264(+0) | release=v5.0.0
 - 2027-01-01 | lightweight | ⭐1427(+0) | release=v5.0.0
+- 2027-01-02 | release_update | ⭐1633(+0) | release=v6.0.1

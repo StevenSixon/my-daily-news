@@ -13,3 +13,4 @@
 - 2026-12-30 | release_update | ⭐385(+0) | release=v0.21.3
 - 2026-12-31 | release_update | ⭐389(+0) | release=v0.21.4
 - 2027-01-01 | release_update | ⭐391(+0) | release=v0.22.0
+- 2027-01-02 | lightweight | ⭐393(+0) | release=v0.22.0

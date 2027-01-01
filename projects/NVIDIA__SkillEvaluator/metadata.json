@@ -1,7 +1,7 @@
 {
   "full_name": "NVIDIA/SkillEvaluator",
   "url": "https://github.com/NVIDIA/SkillEvaluator",
-  "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
+  "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
   "language": "Python",
   "topics": [
     "agent-evaluation",
@@ -9,16 +9,18 @@
     "agent-security",
     "agent-skills",
     "agentic-ai",
+    "ai-agents",
     "benchmark",
+    "ci-templates",
     "claude-code",
     "codex",
-    "evaluate",
     "evaluation",
+    "github-actions",
+    "harbor-framework",
+    "harness",
     "plugin",
     "plugin-evaluation",
     "security-scanner",
-    "skill-eval",
-    "skill-evals",
     "skill-evaluation",
     "skill-evaluator",
     "skills"
@@ -32,13 +34,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 3647,
+  "stars_total": 5699,
   "created_at": "2026-06-24",
-  "pushed_at": "2026-11-18",
-  "latest_release": "v1.0.1",
+  "pushed_at": "2027-01-01",
+  "latest_release": "v1.5.0",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-11-19",
-  "streak_days": 2,
+  "last_seen": "2027-01-02",
+  "streak_days": 3,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -54,6 +56,13 @@
       "stars_total": 3647,
       "stars_gained": 323,
       "release": "v1.0.1"
+    },
+    {
+      "date": "2027-01-02",
+      "reason": "release_update",
+      "stars_total": 5699,
+      "stars_gained": 153,
+      "release": "v1.5.0"
     }
   ]
 }
