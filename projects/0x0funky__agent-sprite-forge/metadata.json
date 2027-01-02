@@ -1,7 +1,7 @@
 {
   "full_name": "0x0funky/agent-sprite-forge",
   "url": "https://github.com/0x0funky/agent-sprite-forge",
-  "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+  "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
   "language": "Python",
   "topics": [
     "2d-game",
@@ -21,7 +21,8 @@
     "sprite-animation",
     "sprite-generator",
     "spritesheet",
-    "tilemap"
+    "tilemap",
+    "unity"
   ],
   "license": "MIT",
   "category": "AI 应用",
@@ -32,13 +33,13 @@
   "confidence": "medium",
   "info_gaps": [],
   "quality_flags": [],
-  "stars_total": 16604,
+  "stars_total": 17135,
   "created_at": "2026-04-23",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "latest_release": "v1.2.2",
   "first_seen": "2026-12-26",
-  "last_seen": "2027-01-02",
-  "streak_days": 8,
+  "last_seen": "2027-01-03",
+  "streak_days": 9,
   "analysis_updated_at": null,
   "appearances": [
     {
@@ -95,6 +96,13 @@
       "reason": "lightweight",
       "stars_total": 16604,
       "stars_gained": 8531,
+      "release": "v1.2.2"
+    },
+    {
+      "date": "2027-01-03",
+      "reason": "lightweight",
+      "stars_total": 17135,
+      "stars_gained": 9273,
       "release": "v1.2.2"
     }
   ]

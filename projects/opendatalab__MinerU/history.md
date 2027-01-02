@@ -8,3 +8,4 @@
 - 2026-12-31 | release_update | ⭐89549(+3455) | release=mineru-4.5.8-released
 - 2027-01-01 | lightweight | ⭐90443(+3770) | release=mineru-4.5.8-released
 - 2027-01-02 | lightweight | ⭐90968(+4706) | release=mineru-4.5.8-released
+- 2027-01-03 | lightweight | ⭐91221(+5320) | release=mineru-4.5.8-released

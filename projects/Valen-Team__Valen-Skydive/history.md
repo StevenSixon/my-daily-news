@@ -1,2 +1,3 @@
 - 2027-01-01 | 🆕新发现 | ⭐905(+0) | release=v0.7.1
 - 2027-01-02 | lightweight | ⭐941(+0) | release=v0.7.1
+- 2027-01-03 | release_update | ⭐949(+0) | release=v0.7.2
